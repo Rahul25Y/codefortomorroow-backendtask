@@ -10,7 +10,7 @@ const jwtAuthUserVerify = async (req, res, next) => {
         req.user = user;
         next();
     } catch (error) {
-        res.status(401).send({status: false, error: "Please authenticate." })
+        res.status(401).send({status: false, error: "token not found,Please authenticate." })
     }
 };
 
